@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.venv/
+venv/
+env/
+*.log
+*.ipynb
+*.md
+data_kaggle/
+tests/
+.DS_Store

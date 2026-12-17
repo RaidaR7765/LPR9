@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+fastapi==0.168.1
+uvicorn==0.58.0
+python-multipart==0.0.34
+pydantic==2.14.4
+ultralytics==8.4.240
+numpy==2.5.4
+pillow==10.3.0
+opencv-python==5.1.0.95
